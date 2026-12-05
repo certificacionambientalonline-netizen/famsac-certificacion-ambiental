@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAMSAC Certificación Ambiental | EIA, DIA, PAMA y estudios ambientales en Perú</title>
+    <meta
+      name="description"
+      content="FAMSAC Ingenieros S.A.C. (RUC 20416969826). Más de 28 años elaborando estudios e instrumentos de gestión ambiental en Perú: DIA, EIA-sd, EIA-d, EVAP, PAMA, DIGESA, ANA y SENACE."
+    />
+    <meta
+      property="og:title"
+      content="FAMSAC Certificación Ambiental | EIA, DIA, PAMA y estudios ambientales en Perú"
+    />
+    <meta
+      property="og:description"
+      content="Estudios e instrumentos de gestión ambiental e ingeniería multidisciplinaria desde 1998 para que tu proyecto avance con seguridad, calidad y respaldo técnico."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Poppins (Títulos) & Open Sans (Cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS vía CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              forest: {
+                950: '#07271E',
+                900: '#0B3B2E',
+                800: '#104D3C',
+              },
+              emeraldCorp: {
+                700: '#15614B',
+                600: '#1B7B5E',
+                500: '#229972',
+              },
+              mintSoft: {
+                50: '#F4FBF8',
+                100: '#ECF7F3',
+                200: '#D6EFE6',
+              },
+            },
+            fontFamily: {
+              display: ['Poppins', 'system-ui', 'sans-serif'],
+              sans: ['"Open Sans"', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Lucide Icons vía CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      html {
+        scroll-padding-top: 5rem;
+      }
+
+      body {
+        font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+        color: #163028;
+        background-color: #ffffff;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+      }
+
+      /* Animaciones suaves al hacer scroll (compositor-only) */
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto !important;
+        }
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+          transition: none !important;
+        }
+      }
+
+      /* Asegura que el widget embebido de Systeme.io nunca genere desborde horizontal */
+      #systeme-form-container,
+      #systeme-form-container > *,
+      #systeme-form-container iframe,
+      #systeme-form-container form {
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+      }
+    </style>
+  </head>
+  <body class="antialiased selection:bg-[#229972]/20 selection:text-[#0B3B2E]">
+    <!-- NAVEGACIÓN SUPERIOR FIJA -->
+    <header
+      id="navbar"
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#15614B]/10 transition-shadow duration-200"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between gap-6 h-16 lg:h-[72px]">
+          <!-- Zona 1: Logo / Marca -->
+          <a
+            href="#inicio"
+            class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#229972] rounded-md py-1"
+            aria-label="FAMSAC Certificación Ambiental - Inicio"
+          >
+            <img
+              src="/assets/aistudio/WhatsApp_Image_2026-11-17_at_5.10.21_PM_536b1898.jpeg"
+              alt="FAMSAC Ingenieros S.A.C."
+              referrerPolicy="no-referrer"
+              class="h-11 lg:h-12 w-auto object-contain"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <span
+              class="hidden font-display font-bold text-xl lg:text-2xl tracking-tight text-[#0B3B2E] whitespace-nowrap"
+            >
+              FAMSAC
+            </span>
+          </a>
+
+          <!-- Zona 2: Enlaces de navegación (Desktop) -->
+          <nav
+            aria-label="Navegación principal"
+            class="hidden lg:flex items-center gap-6 text-sm font-semibold text-[#163028]"
+          >
+            <a
+              href="#inicio"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Inicio
+            </a>
+            <a
+              href="#nosotros"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Nosotros
+            </a>
+            <a
+              href="#servicios-ambientales"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Servicios Ambientales
+            </a>
+            <a
+              href="#otros-servicios"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Otros Servicios
+            </a>
+            <a
+              href="#acreditaciones"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Acreditaciones
+            </a>
+            <a
+              href="#clientes"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Clientes
+            </a>
+            <a
+              href="#contacto"
+              class="nav-link whitespace-nowrap shrink-0 py-1 hover:text-[#15614B] border-b-2 border-transparent hover:border-[#229972] transition-colors"
+            >
+              Contacto
+            </a>
+          </nav>
+
+          <!-- Zona 3: Acción primaria + botón menú móvil -->
+          <div class="flex items-center gap-3 shrink-0">
+            <a
+              href="#contacto"
+              class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-[#229972] hover:bg-[#15614B] rounded-lg transition-colors whitespace-nowrap shrink-0 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#229972] focus-visible:ring-offset-2"
+            >
+              Cotizar proyecto
+            </a>
+
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#0B3B2E] hover:bg-[#ECF7F3] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#229972] transition-colors"
+              aria-label="Abrir menú de navegación"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+            >
+              <i data-lucide="menu" id="icon-menu" class="w-6 h-6"></i>
+              <i data-lucide="x" id="icon-close" class="w-6 h-6 hidden"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden bg-white border-t border-[#15614B]/10 shadow-lg"
+      >
+        <nav
+          aria-label="Navegación móvil"
+          class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1"
+        >
+          <a
+            href="#inicio"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Inicio
+          </a>
+          <a
+            href="#nosotros"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Nosotros
+          </a>
+          <a
+            href="#servicios-ambientales"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Servicios Ambientales
+          </a>
+          <a
+            href="#otros-servicios"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Otros Servicios
+          </a>
+          <a
+            href="#acreditaciones"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Acreditaciones
+          </a>
+          <a
+            href="#clientes"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Clientes
+          </a>
+          <a
+            href="#contacto"
+            class="mobile-nav-link px-3 py-3 rounded-lg text-base font-semibold text-[#0B3B2E] hover:bg-[#ECF7F3] transition-colors"
+          >
+            Contacto
+          </a>
+          <div class="pt-2 mt-1 border-t border-[#15614B]/10">
+            <a
+              href="#contacto"
+              class="mobile-nav-link flex items-center justify-center w-full px-4 py-3 text-base font-semibold text-white bg-[#229972] hover:bg-[#15614B] rounded-lg transition-colors"
+            >
+              Solicita tu cotización
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1) HERO -->
+      <section
+        id="inicio"
+        class="relative overflow-hidden bg-[#0B3B2E] text-white"
+      >
+        <!-- Fotografía 4K ambiental y de ingeniería integrada al fondo -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <img
+            src="/src/assets/images/hero_environmental_engineering_1796505361274.jpg"
+            alt="Infraestructura sostenible e ingeniería ambiental en valle andino del Perú"
+            referrerPolicy="no-referrer"
+            class="w-full h-full object-cover object-center"
+            onerror="this.classList.add('hidden');"
+          />
+
+          <!-- Capa degradada en verde bosque profundo (#0B3B2E al 85%) para máxima legibilidad -->
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#0B3B2E]/90 via-[#0B3B2E]/85 to-[#15614B]/80"
+          ></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-14 md:pt-24 md:pb-20">
+          <div class="max-w-3xl">
+            <p class="text-sm font-semibold tracking-wide text-[#8BE3C2] mb-4">
+              FAMSAC Ingenieros S.A.C. · RUC 20416969826 · Desde 1998
+            </p>
+
+            <h1
+              class="font-display font-bold text-white leading-[1.12] tracking-tight mb-6"
+              style="font-size: clamp(2.25rem, 4.3vw, 3.75rem); text-wrap: balance;"
+            >
+              FAMSAC Certificación Ambiental
+            </h1>
+
+            <p class="text-lg sm:text-xl text-[#ECF7F3]/95 leading-relaxed max-w-2xl mb-4">
+              Estudios e instrumentos de gestión ambiental para que tu proyecto avance con seguridad, calidad y respaldo técnico.
+            </p>
+
+            <p class="text-sm sm:text-base text-[#BCEFD9] font-medium mb-9">
+              “Ingeniería que convierte proyectos en resultados.”
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a
+                href="#contacto"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-semibold text-white bg-[#229972] hover:bg-[#1b805f] rounded-lg shadow-lg shadow-[#07271E]/30 transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8BE3C2]"
+              >
+                <span>Solicita tu cotización</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#servicios-ambientales"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-semibold text-white border border-white/35 bg-white/10 hover:bg-white/20 rounded-lg transition-all duration-200 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <span>Conoce nuestros servicios</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Franja inferior con 4 datos destacados -->
+          <div class="mt-14 pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-5 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-[#229972]/30 flex items-center justify-center shrink-0 text-[#8BE3C2]">
+                <i data-lucide="calendar-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-display font-semibold text-sm sm:text-base text-white leading-snug">
+                  Desde 1998 · Más de 28 años de experiencia
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-5 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-[#229972]/30 flex items-center justify-center shrink-0 text-[#8BE3C2]">
+                <i data-lucide="landmark" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-display font-semibold text-sm sm:text-base text-white leading-snug">
+                  Registro en OSCE
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-5 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-[#229972]/30 flex items-center justify-center shrink-0 text-[#8BE3C2]">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-display font-semibold text-sm sm:text-base text-white leading-snug">
+                  Consultora ambiental acreditada en el sector público
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-5 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-[#229972]/30 flex items-center justify-center shrink-0 text-[#8BE3C2]">
+                <i data-lucide="file-check-2" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-display font-semibold text-sm sm:text-base text-white leading-snug">
+                  Estudios para DIGESA, ANA y SENACE
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2) NOSOTROS -->
+      <section id="nosotros" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+            <!-- Columna de contenido -->
+            <div class="lg:col-span-7 flex flex-col justify-between gap-8 reveal">
+              <div>
+                <p class="text-sm font-semibold text-[#229972] mb-2">
+                  Nosotros · Trayectoria desde 1998
+                </p>
+                <h2
+                  class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight mb-6"
+                  style="text-wrap: balance;"
+                >
+                  Experiencia, rigor técnico y visión integral para viabilizar tus proyectos
+                </h2>
+                <p class="text-base sm:text-lg text-[#2C4A3E] leading-relaxed">
+                  Desde 1998, FAMSAC Ingenieros acompaña a empresas y organizaciones en el desarrollo de proyectos que requieren experiencia, capacidad técnica y una visión integral. Integramos ingeniería, estudios especializados, gestión ambiental y gestión de proyectos para ayudar a nuestros clientes a tomar mejores decisiones, reducir riesgos y avanzar con mayor seguridad hacia la ejecución de sus proyectos.
+                </p>
+              </div>
+
+              <!-- Frase destacada (blockquote con borde verde esmeralda) -->
+              <blockquote
+                class="rounded-xl border-2 border-[#15614B] bg-[#ECF7F3]/75 p-6 sm:p-7"
+              >
+                <p class="font-display font-medium text-lg sm:text-xl text-[#0B3B2E] leading-relaxed">
+                  “Un estudio no es solamente un documento técnico: es una herramienta para tomar decisiones, reducir incertidumbre y hacer viable una inversión.”
+                </p>
+              </blockquote>
+
+              <!-- Tarjeta Nuestra misión -->
+              <div class="rounded-2xl bg-[#F4FBF8] border border-[#15614B]/15 p-6 sm:p-7 shadow-sm">
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="w-9 h-9 rounded-lg bg-[#229972] text-white flex items-center justify-center shrink-0">
+                    <i data-lucide="compass" class="w-5 h-5"></i>
+                  </div>
+                  <h3 class="font-display font-semibold text-xl text-black">
+                    Nuestra misión
+                  </h3>
+                </div>
+                <p class="text-base text-[#2C4A3E] leading-relaxed">
+                  Brindar un servicio técnico pulido y de la más alta integridad, mejorando continuamente mediante la implementación de nuevos protocolos de seguridad, calidad y competitividad.
+                </p>
+              </div>
+            </div>
+
+            <!-- Columna visual estilizada: Equipo de ingenieros supervisando proyecto en campo -->
+            <div class="lg:col-span-5 reveal">
+              <div class="relative h-full min-h-[420px] rounded-2xl overflow-hidden border border-[#15614B]/15 shadow-md bg-[#0B3B2E] flex flex-col justify-end">
+                <img
+                  src="/src/assets/images/nosotros_field_engineers_1796505362140.jpg"
+                  alt="Equipo de ingenieros de FAMSAC supervisando un proyecto ambiental y civil en campo"
+                  referrerPolicy="no-referrer"
+                  class="absolute inset-0 w-full h-full object-cover object-center"
+                  onerror="this.classList.add('hidden');"
+                />
+
+                <!-- Superposición degradada inferior para lectura -->
+                <div class="relative z-10 bg-gradient-to-t from-[#0B3B2E] via-[#0B3B2E]/80 to-transparent p-7 pt-28 text-white">
+                  <p class="text-xs font-semibold tracking-wider text-[#8BE3C2] mb-1.5">
+                    Supervisión e Ingeniería en Campo
+                  </p>
+                  <p class="font-display font-semibold text-lg leading-snug">
+                    Acompañamiento técnico integral desde el estudio base hasta la viabilidad del proyecto.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3) SERVICIOS AMBIENTALES -->
+      <section
+        id="servicios-ambientales"
+        class="py-16 md:py-24 bg-gradient-to-b from-[#ECF7F3] to-[#F4FBF8] border-y border-[#15614B]/10"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12 reveal">
+            <p class="text-sm font-semibold text-[#15614B] mb-2">
+              Especialidad Principal · Gestión Ambiental
+            </p>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight mb-4"
+              style="text-wrap: balance;"
+            >
+              Servicios Ambientales
+            </h2>
+            <p class="text-base sm:text-lg text-[#2C4A3E] leading-relaxed">
+              Elaboramos los instrumentos de gestión ambiental que tu proyecto necesita para cumplir la normativa y obtener su certificación.
+            </p>
+          </div>
+
+          <!-- Cuadrícula de tarjetas con iconos Lucide en verde -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Tarjeta 1 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="file-text" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">01</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Clasificación ambiental y Declaración de Impacto Ambiental (DIA)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Sustento técnico para proyectos de inversión con impactos ambientales leves, asegurando cumplimiento normativo ágil ante la autoridad competente.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="layers" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">02</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Estudios de Impacto Ambiental semidetallado y detallado (EIA-sd y EIA-d)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Líneas base físicas, biológicas y sociales, evaluación de impactos y estrategias de manejo ambiental de alta complejidad técnica.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="search-check" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">03</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Evaluación Ambiental Preliminar (EVAP)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Caracterización temprana del entorno del proyecto para definir su categoría ambiental y anticipar riesgos de diseño y ejecución.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 4 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="settings-2" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">04</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Programa de Adecuación y Manejo Ambiental (PAMA)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Planes de adecuación progresiva para operaciones e infraestructuras en marcha que requieren alinearse a los estándares ambientales vigentes.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 5 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="shield-plus" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">05</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Estudios para la Dirección General de Salud Ambiental (DIGESA)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Expedientes sanitarios, autorizaciones de vertimiento, tratamiento y gestión de calidad de agua y aire ante DIGESA.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 6 -->
+            <article class="reveal bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="droplets" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">06</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg text-black leading-snug mb-2">
+                  Estudios para la Autoridad Nacional del Agua (ANA)
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Estudios hidrológicos, acreditación de disponibilidad hídrica, delimitación de fajas marginales y autorizaciones de uso de agua.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta 7 (ocupa 2 columnas en desktop para mantener balance visual) -->
+            <article class="reveal md:col-span-2 bg-white rounded-2xl p-7 border border-[#15614B]/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center">
+                    <i data-lucide="leaf" class="w-6 h-6"></i>
+                  </div>
+                  <span class="font-display text-sm font-semibold text-[#15614B]/60 tabular-nums">07</span>
+                </div>
+                <h3 class="font-display font-semibold text-lg sm:text-xl text-black leading-snug mb-2">
+                  Evaluaciones, diagnósticos y auditorías ambientales, planes de manejo y monitoreo, residuos sólidos y recursos hídricos
+                </h3>
+                <p class="text-sm sm:text-base text-[#355749] leading-relaxed">
+                  Control operativo y seguimiento continuo de parámetros ambientales, gestión integral de residuos sólidos municipales e industriales, y programas de monitoreo hídrico y de calidad ambiental.
+                </p>
+              </div>
+            </article>
+
+            <!-- Tarjeta de acción directa para cerrar la grilla 3x3 equilibrada -->
+            <div class="reveal bg-[#0B3B2E] text-white rounded-2xl p-7 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-[#229972]/25 text-[#8BE3C2] flex items-center justify-center mb-5">
+                  <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-display font-semibold text-lg leading-snug mb-2">
+                  ¿Necesitas definir el instrumento adecuado?
+                </h3>
+                <p class="text-sm text-[#ECF7F3]/85 leading-relaxed mb-6">
+                  Te asesoramos para identificar los permisos y estudios ambientales exactos que requiere tu inversión.
+                </p>
+              </div>
+              <a
+                href="#contacto"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#229972] hover:bg-[#1b805f] rounded-lg transition-colors whitespace-nowrap"
+              >
+                <span>Solicitar asesoría</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4) OTROS SERVICIOS -->
+      <section id="otros-servicios" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12 reveal">
+            <p class="text-sm font-semibold text-[#229972] mb-2">
+              Ingeniería · Estudios · Gestión de Proyectos
+            </p>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight mb-4"
+              style="text-wrap: balance;"
+            >
+              Otros Servicios Especializados
+            </h2>
+            <p class="text-base sm:text-lg text-[#2C4A3E] leading-relaxed">
+              Soluciones multidisciplinarias de ingeniería para acompañar cada etapa técnica, constructiva y de control de tu proyecto.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- 1. Estudios de Ingeniería -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_estudios_ingenieria_1796505363149.jpg"
+                  alt="Estación total de topografía y estudios geológicos en campo"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">01 · Base Técnica</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Estudios de Ingeniería
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Topografía, fotogrametría, mecánica de suelos, geología, hidrología, hidráulica, estructuras, pavimentos, tráfico, riesgos y arquitectura.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. Expedientes Técnicos y Proyectos -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_expedientes_tecnicos_1796506177241.jpg"
+                  alt="Planos técnicos de ingeniería civil, escalímetro y diseño digital"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">02 · Diseño Definitivo</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Expedientes Técnicos y Proyectos
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Preinversión, expedientes técnicos y definitivos para obras civiles, saneamiento, irrigación, vialidad y edificaciones; valorizaciones y liquidaciones.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. Estudios Ambientales -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_estudios_ambientales_1796506177796.jpg"
+                  alt="Especialista realizando monitoreo ambiental de recursos hídricos en campo"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">03 · Sostenibilidad</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Estudios Ambientales
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  DIA y EIA, evaluaciones, diagnósticos y auditorías, planes de manejo y monitoreo, residuos sólidos y recursos hídricos.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. Agua y Saneamiento -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_agua_saneamiento_1796505363173.jpg"
+                  alt="Planta de tratamiento de agua potable y saneamiento"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">04 · Infraestructura Hídrica</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Agua y Saneamiento
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Agua potable, alcantarillado, plantas de tratamiento, bombeo, reservorios, redes de distribución e instalaciones sanitarias.
+                </p>
+              </div>
+            </article>
+
+            <!-- 5. Obras Hidráulicas e Irrigaciones -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_obras_hidraulicas_1796505362615.jpg"
+                  alt="Presa hidráulica y canal de irrigación en zona agrícola andina"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">05 · Recursos Hídricos</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Obras Hidráulicas e Irrigaciones
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Presas, reservorios, canales de irrigación, acueductos, bocatomas, defensas ribereñas y riego tecnificado.
+                </p>
+              </div>
+            </article>
+
+            <!-- 6. Infraestructura y Obras Civiles -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_infraestructura_civil_1796505363022.jpg"
+                  alt="Puente vial e infraestructura civil moderna en entorno verde"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">06 · Edificaciones y Vías</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Infraestructura y Obras Civiles
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Edificaciones de salud, educación y vivienda; vías, puentes, obras urbanas y supervisión de obras.
+                </p>
+              </div>
+            </article>
+
+            <!-- 7. Gerencia y Control de Proyectos -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_gerencia_proyectos_1796506177557.jpg"
+                  alt="Ingenieros realizando supervisión y control de avance de obra"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">07 · Gestión y Supervisión</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Gerencia y Control de Proyectos
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Gerencia, supervisión e inspección técnica, planeamiento, control, valorizaciones y liquidaciones.
+                </p>
+              </div>
+            </article>
+
+            <!-- 8. Ingeniería Mecánico-Eléctrica -->
+            <article class="reveal bg-white rounded-2xl overflow-hidden border border-[#15614B]/12 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col">
+              <div class="relative h-44 bg-[#0B3B2E] overflow-hidden">
+                <img
+                  src="/src/assets/images/servicio_mecanico_electrica_1796506177984.jpg"
+                  alt="Líneas de transmisión eléctrica y subestación electromecánica en montaña"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="this.classList.add('hidden');"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B3B2E]/90 via-[#0B3B2E]/30 to-transparent"></div>
+                <span class="absolute bottom-3 left-4 text-xs font-semibold text-[#BCEFD9]">08 · Energía y Sistemas</span>
+              </div>
+              <div class="p-6 flex-1">
+                <h3 class="font-display font-semibold text-lg text-black mb-2">
+                  Ingeniería Mecánico-Eléctrica
+                </h3>
+                <p class="text-sm text-[#355749] leading-relaxed">
+                  Instalaciones eléctricas, líneas de transmisión y diseño de sistemas electromecánicos.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5) ACREDITACIONES EN EL SECTOR PÚBLICO -->
+      <section
+        id="acreditaciones"
+        class="py-16 md:py-24 bg-gradient-to-b from-[#F4FBF8] to-[#ECF7F3] border-y border-[#15614B]/10"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12 reveal">
+            <p class="text-sm font-semibold text-[#15614B] mb-2">
+              Respaldo Institucional
+            </p>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight mb-4"
+              style="text-wrap: balance;"
+            >
+              Acreditaciones en el Sector Público
+            </h2>
+            <p class="text-base sm:text-lg text-[#2C4A3E] leading-relaxed">
+              Contamos con registros y acreditaciones oficiales que avalan nuestra capacidad técnica para elaborar estudios y consultorías ante las principales entidades del Estado peruano.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="reveal bg-white rounded-2xl p-6 border border-[#15614B]/12 shadow-sm flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-base text-black leading-snug">
+                  Registro Nacional de Proveedores (RNP) del Organismo Supervisor de las Contrataciones del Estado (OSCE)
+                </h3>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl p-6 border border-[#15614B]/12 shadow-sm flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-base text-black leading-snug">
+                  Consultora ambiental y de saneamiento en el Ministerio de Vivienda, Construcción y Saneamiento
+                </h3>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl p-6 border border-[#15614B]/12 shadow-sm flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-base text-black leading-snug">
+                  Servicio Nacional de Certificación Ambiental para las Inversiones Sostenibles (SENACE)
+                </h3>
+              </div>
+            </div>
+
+            <div class="reveal bg-white rounded-2xl p-6 border border-[#15614B]/12 shadow-sm flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-base text-black leading-snug">
+                  Consultora ambiental del Ministerio de Agricultura y Riego
+                </h3>
+              </div>
+            </div>
+
+            <div class="reveal md:col-span-2 lg:col-span-2 bg-white rounded-2xl p-6 border border-[#15614B]/12 shadow-sm flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-[#ECF7F3] text-[#229972] flex items-center justify-center shrink-0">
+                <i data-lucide="badge-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-base text-black leading-snug">
+                  Consultora ambiental del Ministerio de Energía y Minas (MINEM)
+                </h3>
+                <p class="text-sm text-[#355749] mt-1">
+                  Habilitación para la elaboración y gestión de estudios ambientales en proyectos energéticos y mineros.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6) CLIENTES -->
+      <section id="clientes" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+            <p class="text-sm font-semibold text-[#229972] mb-2">
+              Confianza Comprobada
+            </p>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight"
+              style="text-wrap: balance;"
+            >
+              Conoce a algunos de nuestros clientes
+            </h2>
+          </div>
+
+          <div class="reveal bg-white rounded-2xl p-6 sm:p-10 md:p-12 border border-[#15614B]/12 shadow-sm max-w-5xl mx-auto">
+            <div class="flex items-center justify-center">
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-12-04_at_8.24.56_PM_5eae1341.jpeg"
+                alt="Mosaico de organizaciones y empresas clientes de FAMSAC Ingenieros S.A.C."
+                referrerPolicy="no-referrer"
+                class="w-full max-w-4xl h-auto object-contain mx-auto rounded-xl"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div
+                class="hidden w-full py-12 px-6 rounded-xl bg-[#F4FBF8] border border-[#15614B]/15 text-center"
+              >
+                <div class="w-12 h-12 rounded-xl bg-[#ECF7F3] text-[#15614B] flex items-center justify-center mx-auto mb-3">
+                  <i data-lucide="building-2" class="w-6 h-6"></i>
+                </div>
+                <p class="font-display font-semibold text-base text-black">
+                  Empresas privadas, gobiernos locales y entidades del sector público confían en FAMSAC
+                </p>
+                <p class="text-sm text-[#355749] mt-1">
+                  Mosaico de logos corporativos disponible en <code>clientes.png</code>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7) CONTACTO (INTEGRACIÓN CON SYSTEME.IO) -->
+      <section
+        id="contacto"
+        class="py-16 md:py-24 bg-gradient-to-b from-[#ECF7F3] to-[#F4FBF8] border-t border-[#15614B]/10"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12 reveal">
+            <p class="text-sm font-semibold text-[#15614B] mb-2">
+              Contacto
+            </p>
+            <h2
+              class="font-display font-bold text-3xl sm:text-4xl text-black tracking-tight"
+              style="text-wrap: balance;"
+            >
+              Tu proyecto merece una consultora que se involucre y genere resultados. ¡Conversemos!
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <!-- Columna izquierda: Información de atención directa -->
+            <div class="lg:col-span-5 reveal bg-white rounded-2xl p-7 sm:p-8 border border-[#15614B]/12 shadow-sm">
+              <h3 class="font-display font-semibold text-xl text-black mb-3">
+                Atención técnica especializada
+              </h3>
+              <p class="text-base text-[#355749] leading-relaxed mb-6">
+                Completa el formulario adjunto para evaluar el alcance técnico, normativo y ambiental de tu proyecto junto a nuestro equipo de especialistas.
+              </p>
+
+              <div class="rounded-xl bg-[#F4FBF8] border border-[#15614B]/15 p-5 mb-6 space-y-3">
+                <div class="flex items-start gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-[#229972]/15 text-[#15614B] flex items-center justify-center shrink-0">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                  </span>
+                  <p class="text-sm text-[#2C4A3E] leading-snug">
+                    Diagnóstico preliminar del instrumento ambiental requerido (DIA, EIA-sd, EIA-d, EVAP o PAMA).
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="w-8 h-8 rounded-lg bg-[#229972]/15 text-[#15614B] flex items-center justify-center shrink-0">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                  </span>
+                  <p class="text-sm text-[#2C4A3E] leading-snug">
+                    Gestión integral ante DIGESA, ANA, SENACE, MINEM y gobiernos locales.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-[#15614B]/10 space-y-2 text-sm text-[#355749]">
+                <p class="font-display font-semibold text-black">
+                  FAMSAC Ingenieros S.A.C.
+                </p>
+                <p>RUC 20416969826 · Desde 1998</p>
+                <p class="italic text-[#15614B]">
+                  “Ingeniería que convierte proyectos en resultados.”
+                </p>
+              </div>
+            </div>
+
+            <!-- Columna derecha: Contenedor limpio y centrado con script de Systeme.io -->
+            <div class="lg:col-span-7 reveal bg-white rounded-2xl p-6 sm:p-8 border border-[#15614B]/12 shadow-sm">
+              <div
+                id="systeme-form-container"
+                class="w-full max-w-full mx-auto overflow-x-hidden flex flex-col items-center justify-center min-h-[260px]"
+              >
+                <script
+                  id="form-script-tag-26261959"
+                  src="https://certificacionambiental-online.systeme.io/public/remote/page/46973453e4363b0d3e98ff40d226a740f719f92f.js"
+                ></script>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8) FOOTER -->
+    <footer class="bg-[#0B3B2E] text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+          <!-- Marca y RUC -->
+          <div class="md:col-span-5 space-y-4">
+            <a href="#inicio" class="inline-flex items-center">
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-11-17_at_5.10.21_PM_536b1898.jpeg"
+                alt="FAMSAC Ingenieros S.A.C."
+                referrerPolicy="no-referrer"
+                class="h-12 w-auto object-contain bg-white rounded-xl px-3 py-2"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <span class="hidden font-display font-bold text-2xl tracking-tight text-white">
+                FAMSAC
+              </span>
+            </a>
+            <p class="text-sm text-[#ECF7F3]/85 leading-relaxed max-w-sm">
+              FAMSAC Ingenieros S.A.C. · RUC 20416969826. Más de 28 años desarrollando estudios ambientales y proyectos de ingeniería con rigor técnico e integridad.
+            </p>
+          </div>
+
+          <!-- Enlaces rápidos -->
+          <div class="md:col-span-4">
+            <h3 class="font-display font-semibold text-sm text-[#8BE3C2] mb-4">
+              Navegación rápida
+            </h3>
+            <ul class="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-[#ECF7F3]/90">
+              <li>
+                <a href="#inicio" class="hover:text-[#8BE3C2] transition-colors">Inicio</a>
+              </li>
+              <li>
+                <a href="#nosotros" class="hover:text-[#8BE3C2] transition-colors">Nosotros</a>
+              </li>
+              <li>
+                <a href="#servicios-ambientales" class="hover:text-[#8BE3C2] transition-colors">Servicios Ambientales</a>
+              </li>
+              <li>
+                <a href="#otros-servicios" class="hover:text-[#8BE3C2] transition-colors">Otros Servicios</a>
+              </li>
+              <li>
+                <a href="#acreditaciones" class="hover:text-[#8BE3C2] transition-colors">Acreditaciones</a>
+              </li>
+              <li>
+                <a href="#clientes" class="hover:text-[#8BE3C2] transition-colors">Clientes</a>
+              </li>
+              <li>
+                <a href="#contacto" class="hover:text-[#8BE3C2] transition-colors">Contacto</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Solicitud de cotización en footer -->
+          <div class="md:col-span-3">
+            <h3 class="font-display font-semibold text-sm text-[#8BE3C2] mb-4">
+              Consultas y Cotizaciones
+            </h3>
+            <p class="text-sm text-[#ECF7F3]/85 leading-relaxed mb-4">
+              Envíanos los detalles de tu proyecto a través de nuestro formulario de contacto.
+            </p>
+            <a
+              href="#contacto"
+              class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#229972] hover:bg-[#1b805f] rounded-lg transition-colors whitespace-nowrap"
+            >
+              <span>Solicitar cotización</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-[#ECF7F3]/75">
+          <p>© 2026 FAMSAC Ingenieros S.A.C. Todos los derechos reservados</p>
+          <p>Ingeniería que convierte proyectos en resultados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botón "Volver arriba" suave -->
+    <button
+      id="back-to-top"
+      type="button"
+      aria-label="Volver arriba"
+      class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-[#15614B] hover:bg-[#229972] text-white shadow-lg flex items-center justify-center opacity-0 translate-y-4 pointer-events-none transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#229972] focus-visible:ring-offset-2"
+    >
+      <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // 1. Inicializar Lucide Icons
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+
+        // 2. Menú móvil hamburguesa
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconMenu = document.getElementById('icon-menu');
+        const iconClose = document.getElementById('icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function toggleMobileMenu(forceClose) {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          const shouldClose = forceClose === true || isOpen;
+
+          if (shouldClose) {
+            mobileMenu.classList.add('hidden');
+            iconMenu.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          } else {
+            mobileMenu.classList.remove('hidden');
+            iconMenu.classList.add('hidden');
+            iconClose.classList.remove('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          }
+        }
+
+        if (mobileBtn && mobileMenu) {
+          mobileBtn.addEventListener('click', function () {
+            toggleMobileMenu(false);
+          });
+
+          mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              toggleMobileMenu(true);
+            });
+          });
+        }
+
+        // 3. Animaciones al hacer scroll con Intersection Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+          revealElements.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        } else {
+          const observer = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            {
+              threshold: 0.12,
+              rootMargin: '0px 0px -32px 0px',
+            }
+          );
+
+          revealElements.forEach(function (el) {
+            observer.observe(el);
+          });
+        }
+
+        // 4. Botón "Volver arriba" y sombra sutil en navbar al hacer scroll
+        const backToTopBtn = document.getElementById('back-to-top');
+        const navbar = document.getElementById('navbar');
+
+        function handleScroll() {
+          const scrollY = window.scrollY || window.pageYOffset;
+
+          if (navbar) {
+            if (scrollY > 12) {
+              navbar.classList.add('shadow-md');
+            } else {
+              navbar.classList.remove('shadow-md');
+            }
+          }
+
+          if (backToTopBtn) {
+            if (scrollY > 420) {
+              backToTopBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+              backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+              backToTopBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+              backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+          }
+        }
+
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll();
+
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener('click', function () {
+            window.scrollTo({
+              top: 0,
+              behavior: prefersReducedMotion ? 'auto' : 'smooth',
+            });
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

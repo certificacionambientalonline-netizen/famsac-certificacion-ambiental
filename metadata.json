@@ -1,0 +1,6 @@
+{
+  "name": "FAMSAC Certificación Ambiental",
+  "description": "Consultora ambiental e ingeniería en Perú desde 1998. Elaboración de EIA, DIA, EVAP, PAMA, estudios para DIGESA, ANA y SENACE, y proyectos multidisciplinarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
